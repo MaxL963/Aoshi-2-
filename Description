@@ -1,0 +1,425 @@
+Here the web design i want :
+Create a modern responsive landing page website for a Thai chili sauce brand called **Aoshi**.
+
+Products list:
+
+1. น้ำจิ้มย่างเกาหลี
+   images: 1.webp, Product1.jpg
+
+2. น้ำจิ้มสุกี้
+   images: 2.webp, Product2.jpg
+
+3. น้ำจิ้มเย็นตาโฟ
+   images: 3.webp, Product3.jpg
+
+4. น้ำจิ้มแจ่วฮ้อน
+   images: 4.webp, Product4.jpg
+
+5. น้ำจิ้มสุกี้ สูตรกวางตุ้ง
+   images: 5.webp, Product5.jpg
+
+Design style:
+
+* modern minimal
+* red theme color
+* clean product showcase
+* responsive for mobile and desktop
+* premium food brand style
+* soft shadows
+* smooth hover animations
+
+UI system requirements:
+
+Spacing system:
+Use consistent spacing scale:
+8px, 16px, 24px, 32px, 48px, 64px
+
+Typography scale:
+
+* H1 : 40px
+* H2 : 32px
+* H3 : 24px
+* Body text : 16px
+* Small text : 14px
+
+Use clean modern fonts.
+
+Layout structure:
+
+1. Top Navbar
+
+* logo on the left
+* menu buttons: สินค้า, เกี่ยวกับเรา, ติดต่อเรา
+* social icons on the right: Facebook, Shopee, Lazada, LINE
+* Facebook, Shopee, Lazada open in new tab
+* LINE icon is not clickable
+* display text next to LINE icon: "LINE ID : aoshi2456.sauce"
+    * Facebook : https://www.facebook.com/aoshisukiyaki
+    * Shopee : https://s.shopee.co.th/6fapMcsdRn
+    * Lazada : https://www.lazada.co.th/shop/aoshi-sauce/?spm=a2o4m.pdp_revamp.seller.1.5afa21c3e1Vw9t&itemId=4971784937&channelSource=pdp
+
+2. Hero Banner
+
+* full width hero section
+* background image showing chili sauce products
+* dark overlay
+* company logo centered
+* brand headline
+* call to action button "ดูสินค้า"
+* smooth fade animation
+
+3. Featured Products Section
+   Title: "สินค้าแนะนำ"
+
+Display 3 product cards.
+
+Each card contains:
+
+* product image
+* product name
+* price range "฿48 - ฿88"
+* red button "ดูสินค้า"
+
+Product card animation:
+
+* hover lift effect
+* shadow increase
+* slight image zoom
+
+4. Product List Section
+   Title: "รายการสินค้าทั้งหมด"
+
+Display all 5 products using responsive grid layout.
+
+5. Product Detail Page
+
+Design similar to Shopee product layout.
+
+Layout structure:
+
+Left side:
+
+* large product image
+* small thumbnail gallery below
+
+Right side:
+
+* product name
+* price range
+* short description
+* product highlights
+* red "ติดต่อสั่งซื้อ" button
+* link to Shopee and Lazada
+
+Add clean product information section below.
+
+6. About Page
+
+Title: "เกี่ยวกับเรา"
+
+Sections:
+
+จุดเริ่มต้นของเอโอชิ
+
+นี่คือจุดเริ่มต้น เมื่อตอนเด็ก คุณแม่อยากให้ลูกได้กิน อาหารที่หรู แพง สมัยนั้น สุกี้ยากี้ คือ อาหารระดับภัตตาคาร แต่ด้วยมีลูก 4 คน ค่าใช้จ่ายมีมาก จำเป็นต้องประหยัด จึงต้องทำอาหารเองเพื่อลดค่าใช้จ่าย
+
+น้ำจิ้มสุกี้ คือหัวใจสำคัญของเมนูสุกี้ คุณแม่ใช้การผสมผสานระหว่างสูตรไหหลำ และกวางตุ้ง ดัดแปลงให้เข้ากัน มีทั้งรสมันจากเต้าหู้ยี้ และเผ็ดลึกจากซอสพริก เพิ่มความจัดจ้านด้วยพริกสด น้ำส้ม และส่วนผสมอื่นอีกหลายอย่าง
+
+เมื่อทำสำเร็จแล้วมีจำนวนมากเพราะทำหม้อใหญ่ เลยแจกจ่ายไปยังเพื่อนบ้านให้ลองชิม หลังจากนั้นก็มีคำเรียกร้องให้ทำขาย จากปากต่อปาก ค่อยๆเพิ่มจำนวนมากขึ้น
+
+จนกระทั่งปี 2542 จึงได้มีการจดทะเบียน อย ทำฉลาก และขายตามร้านค้า ตลาด เป็นครั้งแรก
+
+หลังจากนั้นจึงเริ่มได้พัฒนาสูตรในการหมักหมูย่างเกาหลี และมีน้ำจิ้มย่างเกาหลีเกิดขึ้นควบคู่
+
+ในปีแรกที่ออกงาน OTOP และได้รับรางวัล OTOP 5 ดาว ในหลายปีต่อมา
+
+ปัจจุบันมี
+
+* น้ำจิ้มสุกี้ยากี้
+* ซอสหมักย่างเกาหลี
+* น้ำจิ้มย่างเกาหลี
+* น้ำจิ้มสุกี้สูตรกวางตุ้ง
+* น้ำจิ้มสุกี้สูตรเผ็ดน้อย
+* ซอสเย็นตาโฟ
+
+จำหน่ายทั้งในตลาด ร้านค้า และผลิตแบบ OEM
+
+แนวคิดบริษัท
+
+Create a paragraph describing the company philosophy:
+focus on traditional recipes, homemade quality, authentic Thai flavor, and continuous product development.
+
+มาตรฐานการผลิต
+
+Create a paragraph describing the production standards:
+emphasize quality control, hygiene, and careful ingredient selection.
+
+รางวัล
+
+Show OTOP certification image: OTOP.png
+
+ช่องทางการจัดจำหน่าย
+
+Show icons or links for:
+
+* Shopee
+* Lazada
+* local retail stores
+
+ติดต่อบริษัท
+
+ห้างหุ้นส่วนจำกัด เอโอชิ2456
+
+สำนักงานใหญ่
+480 ซอยพระรามที่ 2 ซอย 76
+แขวงแสมดำ เขตบางขุนเทียน
+กรุงเทพฯ 10150
+
+เลขประจำตัวผู้เสียภาษีอากร
+0103559002302
+
+โทร. 095-632-4632
+
+7. Footer
+
+Footer should contain:
+
+* company information
+* contact details
+* social links
+* copyright
+
+Technical requirements:
+
+* HTML5
+* CSS3
+* responsive layout using Flexbox or Grid
+* smooth animations
+* reusable components
+* clean and well-structured code
+
+Product Variants (Size Selection)
+
+Each product has 3 size options.
+
+Sizes and prices:
+
+* เล็ก (Small) : ฿48
+* กลาง (Medium) : ฿68
+* ใหญ่ (Large) : ฿88
+
+Product Detail Page Requirements:
+
+Add size selection similar to Shopee product variants.
+
+Design:
+
+* display size options as selectable buttons
+* show 3 buttons: เล็ก, กลาง, ใหญ่
+* highlight the selected size
+* update displayed price when size changes
+
+Example behavior:
+
+* default selected size: เล็ก
+* when user selects "กลาง" → price changes to ฿68
+* when user selects "ใหญ่" → price changes to ฿88
+
+UI design:
+
+* rounded buttons
+* red border when selected
+* smooth hover animation
+
+Example layout on product detail page:
+
+Product Name
+Selected price display (changes based on size)
+
+Size options:
+[ เล็ก ]  [ กลาง ]  [ ใหญ่ ]
+
+Contact / Order button:
+"สั่งซื้อผ่าน Shopee"
+"สั่งซื้อผ่าน Lazada"
+
+Technical requirements:
+
+* implement using simple JavaScript
+* update price dynamically without page reload
+* maintain responsive layout for mobile
+
+Advanced UI Features
+
+1. Product Image Gallery (Shopee Style)
+
+Implement a product image gallery on the product detail page similar to Shopee.
+
+Layout:
+
+* large main product image on top
+* thumbnail images displayed below the main image
+
+Behavior:
+
+* when the user hovers over a thumbnail, the main image updates
+* add smooth fade or zoom transition when the image changes
+* highlight the active thumbnail with a border
+
+Example thumbnails:
+Product1.jpg
+Product2.jpg
+Product3.jpg
+Product4.jpg
+Product5.jpg
+
+UI design:
+
+* thumbnail images arranged horizontally
+* small rounded corners
+* subtle shadow
+* hover effect (slight zoom or border highlight)
+
+Technical requirements:
+
+* implement using JavaScript
+* change main image dynamically without page reload
+* smooth transition animation
+* responsive layout for mobile and desktop
+
+2. Navbar Scroll Effect
+
+Add a modern navbar scroll behavior.
+
+Behavior:
+
+* when the page is at the top, the navbar background is slightly transparent
+* when the user scrolls down, the navbar becomes solid red
+* add a small shadow to the navbar when scrolling
+* smooth transition animation
+
+Additional behavior:
+
+* navbar should remain sticky at the top of the screen
+* menu buttons should have hover underline animation
+* logo stays on the left and social icons remain on the right
+
+Technical requirements:
+
+* use JavaScript to detect scroll position
+* apply CSS transition for smooth animation
+* maintain responsive behavior on mobile
+
+
+Additional UX and Performance Improvements
+
+1. Section Reveal Animation (Scroll Animation)
+
+Add modern scroll reveal animations for website sections.
+
+Behavior:
+
+* when a section enters the viewport, it smoothly fades in and moves slightly upward
+* animation should only trigger once when the user scrolls down
+
+Apply reveal animation to these sections:
+
+* Hero content
+* Featured Products
+* Product Grid
+* About sections
+* Certification section
+* Contact sections
+
+Animation style:
+
+* fade-in
+* slight upward movement
+* duration around 0.6s – 0.8s
+* smooth easing
+
+Technical requirements:
+
+* use Intersection Observer API in JavaScript
+* add a CSS class like ".reveal" for animation trigger
+* ensure animations do not affect page performance
+
+2. Image Lazy Loading
+
+Improve page performance by lazy loading images.
+
+Behavior:
+
+* images should only load when they are near the viewport
+* reduce initial page load time
+
+Apply lazy loading to:
+
+* product images
+* hero banner images
+* gallery thumbnails
+* certification images
+
+Technical requirements:
+
+* use the HTML attribute loading="lazy"
+* ensure images have proper width and height attributes to prevent layout shifting
+* optimize images for web performance
+
+3. Responsive Design
+
+Ensure the entire website works perfectly on all screen sizes.
+
+Breakpoints:
+
+Desktop
+1200px and above
+
+Tablet
+768px – 1199px
+
+Mobile
+below 768px
+
+Responsive behavior requirements:
+
+Navbar
+
+* collapse menu into a hamburger menu on mobile
+* menu should slide open smoothly
+
+Product Grid
+
+* desktop: 3–4 columns
+* tablet: 2 columns
+* mobile: 1 column
+
+Hero Section
+
+* scale hero text properly
+* maintain centered logo and headline
+
+Product Cards
+
+* images remain proportional
+* buttons remain easy to tap
+
+Product Detail Page
+
+* stack layout vertically on mobile
+* gallery on top
+* product information below
+
+Typography
+
+* scale headings and body text properly for smaller screens
+
+Spacing
+
+* reduce margins and padding appropriately on mobile devices
+
+Technical requirements:
+
+* use CSS Flexbox or Grid
+* use media queries for breakpoints
+* maintain clean and readable layout across all devices

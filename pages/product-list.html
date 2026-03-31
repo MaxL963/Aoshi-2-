@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>รายการสินค้า - Aoshi</title>
+  <link rel="icon" type="image/x-icon" href="../assests/images/Banner/Logo.png">
+  <link rel="stylesheet" href="../assests/css/variables.css">
+  <link rel="stylesheet" href="../assests/css/main.css">
+  <link rel="stylesheet" href="../assests/css/layout.css">
+  <link rel="stylesheet" href="../assests/css/components.css">
+  <link rel="stylesheet" href="../assests/css/animation.css">
+</head>
+<body>
+  <div id="nav-placeholder"></div>
+
+  <main class="container page-main">
+    <section class="page-hero reveal">
+      <p class="section-kicker">Products</p>
+      <h1 class="section-title">รายการสินค้าทั้งหมด</h1>
+      <p class="page-lead">รวมสินค้าน้ำจิ้มและซอสแนะนำของ Aoshi พร้อมภาพสินค้า ราคาช่วง และลิงก์ไปยังหน้ารายละเอียดสินค้า</p>
+    </section>
+    <section class="reveal">
+      <p class="search-summary" id="list-search-summary" hidden></p>
+      <div class="toolbar">
+        <div class="filter-chips" id="list-filters"></div>
+      </div>
+      <div id="list" class="product-list-grid"></div>
+      <p class="empty-state" id="list-empty" hidden></p>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">Top</button>
+
+  <script src="../assests/java/utils.js"></script>
+  <script src="../assests/java/product-data.js"></script>
+  <script src="../assests/java/filter.js"></script>
+  <script src="../assests/java/search.js"></script>
+  <script src="../assests/java/app.js"></script>
+</body>
+</html>

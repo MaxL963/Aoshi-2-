@@ -1,0 +1,9 @@
+.reveal{
+  opacity:0;
+  transform:translateY(24px);
+  transition:opacity .75s ease, transform .75s ease;
+}
+.reveal.is-revealed{
+  opacity:1;
+  transform:translateY(0);
+}
